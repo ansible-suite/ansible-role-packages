@@ -1,3 +1,15 @@
 ---
+
+## Default variables
+
+#### packages [[[
+# **List**. Packages to install. May contain nested lists.
+# Default value:
 packages: []
+# ]]]
+
+#### packages_remove [[[
+# **List**. Packages to remove. May contain nested lists.
+# Default value:
 packages_remove: []
+# ]]]
